@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Curso interativo CTN arts. 96 a 112">
+  <meta name="description" content="Curso contínuo CTN arts. 96 a 112 — Legislação Tributária FGV">
   <meta name="theme-color" content="#0a0e17">
-  <title>Início | CTN arts. 96–112</title>
+  <title>CTN arts. 96–112 | Estudo completo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="premium-site">
+<body class="premium-site single-page">
   <a class="skip-link" href="#conteudo-principal">Ir ao conteúdo</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="#inicio" data-anchor>
         <span class="brand-badge" aria-hidden="true">§</span>
         <div>
           <p class="brand-kicker">Academia Tributária</p>
@@ -23,7 +23,7 @@
         </div>
       </a>
       <div class="header-actions">
-        <a class="btn btn-primary btn-sm header-cta" href="simulado.html">Simulado</a>
+        <a class="btn btn-primary btn-sm header-cta" href="#simulado" data-anchor>Simulado</a>
         <button type="button" class="btn btn-icon" id="theme-toggle" aria-pressed="false" aria-label="Alternar tema claro">
           <span class="theme-icon" aria-hidden="true">☀</span>
         </button>
@@ -32,74 +32,236 @@
     </div>
   </header>
   <div class="layout">
-    <aside class="sidebar" id="sidebar" aria-label="Navegação do site">
-      <p class="sidebar-label">Trilha do curso</p>
+    <aside class="sidebar" id="sidebar" aria-label="Navegação por seções">
+      <p class="sidebar-label">Sumário</p>
       <nav>
       <ul class="site-nav" id="site-nav-list">
-      <li><a href="index.html" class="is-active"><span aria-hidden="true">⌂ </span>Início</a></li>
+      <li><a href="#inicio" data-anchor><span aria-hidden="true">⌂ </span>Início</a></li>
       <li class="nav-group"><span class="nav-group-label">Capítulos</span><ul>
-      <li><a href="capitulo-1.html">1. Fontes (96–100)</a></li>
-      <li><a href="capitulo-2.html">2. Vigência (101–104)</a></li>
-      <li><a href="capitulo-3.html">3. Aplicação (105–106)</a></li>
-      <li><a href="capitulo-4.html">4. Interpretação (107, 109–112)</a></li>
-      <li><a href="capitulo-5.html">5. Integração (108)</a></li>
+      <li><a href="#capitulo-1" data-anchor>1. Fontes (96–100)</a></li>
+      <li><a href="#capitulo-2" data-anchor>2. Vigência (101–104)</a></li>
+      <li><a href="#capitulo-3" data-anchor>3. Aplicação (105–106)</a></li>
+      <li><a href="#capitulo-4" data-anchor>4. Interpretação (107, 109–112)</a></li>
+      <li><a href="#capitulo-5" data-anchor>5. Integração (108)</a></li>
       </ul></li>
       <li class="nav-group"><span class="nav-group-label">Prática</span><ul>
-      <li><a href="simulado.html">Simulado FGV (30 questões)</a></li>
-      <li><a href="flashcards.html">Flashcards</a></li>
-      <li><a href="exercicios.html">Exercícios guiados</a></li>
+      <li><a href="#simulado" data-anchor>Simulado FGV (30 questões)</a></li>
+      <li><a href="#flashcards" data-anchor>Flashcards</a></li>
+      <li><a href="#exercicios" data-anchor>Exercícios guiados</a></li>
       </ul></li>
       <li class="nav-group"><span class="nav-group-label">Referências</span><ul>
-      <li><a href="sintese.html">Quadro-síntese</a></li>
-      <li><a href="glossario.html">Glossário</a></li>
-      <li><a href="fontes.html">Fontes oficiais</a></li>
+      <li><a href="#sintese" data-anchor>Quadro-síntese</a></li>
+      <li><a href="#glossario" data-anchor>Glossário</a></li>
+      <li><a href="#fontes" data-anchor>Fontes oficiais</a></li>
       </ul></li>
       </ul>
       </nav>
     </aside>
     <main class="main" id="conteudo-principal" tabindex="-1">
-      <nav class="breadcrumb" aria-label="Você está em"><span aria-current="page">Início</span></nav>
 
-      <section class="hero-premium">
-        <span class="hero-badge">Receita Federal 2027 · FGV</span>
-        <h2>Legislação Tributária no CTN</h2>
+      <section id="inicio" class="hero-premium study-section" aria-label="Introdução">
+        <span class="hero-badge">Receita Federal 2027 · FGV · Página única</span>
+        <h2 id="inicio-heading">Legislação Tributária — CTN arts. 96 a 112</h2>
         <p class="lead">
-          Curso em <strong>páginas HTML estáticas</strong>: cada capítulo é um arquivo com conteúdo completo,
-          navegação por links e design premium (justiça · dourado · azul profundo).
+          Role para estudar do Capítulo 1 ao 5, simulado, flashcards e referências.
+          Use o menu à esquerda para pular com âncoras (<code>#capitulo-1</code>, <code>#simulado</code>…).
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="capitulo-1.html">Começar capítulo 1</a>
-          <a class="btn btn-ghost" href="simulado.html">Simulado FGV</a>
+          <a class="btn btn-primary" href="#capitulo-1" data-anchor>Começar capítulo 1</a>
+          <a class="btn btn-ghost" href="#simulado" data-anchor>Ir ao simulado</a>
         </div>
         <div class="hero-stats">
           <div class="hero-stat"><strong>5</strong><span>Capítulos</span></div>
           <div class="hero-stat"><strong>30</strong><span>Questões</span></div>
-          <div class="hero-stat"><strong>96–112</strong><span>Arts. CTN</span></div>
+          <div class="hero-stat"><strong>1</strong><span>Página</span></div>
         </div>
       </section>
 
-      <section class="panel">
-        <p class="section-kicker">Trilha</p>
-        <h2>Capítulos do curso</h2>
-        <div class="chapter-grid">
-          <a class="chapter-card" href="capitulo-1.html"><h3>1 · Fontes</h3><p>Arts. 96–100 · Legalidade · Normas complementares</p><span class="card-meta">capitulo-1.html →</span></a>
-          <a class="chapter-card" href="capitulo-2.html"><h3>2 · Vigência</h3><p>Arts. 101–104 · LINDB · Art. 104</p><span class="card-meta">capitulo-2.html →</span></a>
-          <a class="chapter-card" href="capitulo-3.html"><h3>3 · Aplicação</h3><p>Arts. 105–106 · Retroatividade</p><span class="card-meta">capitulo-3.html →</span></a>
-          <a class="chapter-card" href="capitulo-4.html"><h3>4 · Interpretação</h3><p>LC 236/2026 · Arts. 109–112</p><span class="card-meta">capitulo-4.html →</span></a>
-          <a class="chapter-card" href="capitulo-5.html"><h3>5 · Integração</h3><p>Art. 108 · Ordem A-T-P-E</p><span class="card-meta">capitulo-5.html →</span></a>
-        </div>
+      <section id="capitulo-1" class="study-section panel" aria-labelledby="capitulo-1-heading">
+        <h2 id="capitulo-1-heading">Fontes da legislação tributária</h2>
+<p class="lead">Arts. 96 a 100 do CTN · Competência reservada à lei · Tratados · Decretos · Normas complementares e o parágrafo único do art. 100.</p>
+
+<h3 id="fontes-materiais-formais">Fontes formais x materiais</h3>
+<p><strong>Fontes materiais</strong> são os fatos econômicos (renda, propriedade, circulação de mercadorias). <strong>Fontes formais</strong> são os veículos normativos — tema dos arts. 96 a 100.</p>
+
+<h3 id="art96">Art. 96 — Conceito de legislação tributária</h3>
+<div class="law-quote"><p>Compreende <strong>leis</strong>, <strong>tratados e convenções internacionais</strong>, <strong>decretos</strong> e <strong>normas complementares</strong> que versem, no todo ou em parte, sobre tributos e relações jurídicas pertinentes.</p></div>
+<aside class="enrichment-box"><h4>Enriquecimento · Planalto</h4><p>Texto oficial: <a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">CTN compilado (Lei 5.172/1966)</a>.</p></aside>
+
+<table class="compare-table"><thead><tr><th>Critério</th><th>Lei (sentido estrito)</th><th>Legislação tributária (art. 96)</th></tr></thead>
+<tbody>
+<tr><td>Amplitude</td><td>Espécie legislativa</td><td>Gênero: leis + tratados + decretos + normas complementares</td></tr>
+<tr><td>Reserva</td><td>Art. 97 — instituto tributário nuclear</td><td>Detalha obrigações acessórias, prazos, procedimentos (sem criar tributo)</td></tr>
+</tbody></table>
+
+<div class="pega"><h4>Pegadinha FGV</h4><p>Alternativa que exclui tratados internacionais ou práticas reiteradas do art. 96 está <strong>errada</strong> — ambos integram a legislação tributária (práticas via art. 100, III).</p></div>
+
+<h3 id="art97">Art. 97 — Legalidade estrita</h3>
+<p>Somente a lei pode: instituir/extinguir/majorar/reduzir; definir fato gerador da <em>obrigação principal</em> e sujeito passivo; fixar alíquota e base; cominar penalidades; prever exclusão, suspensão e extinção de créditos ou dispensa/redução de penalidades.</p>
+<ul>
+<li><strong>§ 1º</strong> — modificação onerosa da base de cálculo = majoração.</li>
+<li><strong>§ 2º</strong> — mera atualização monetária até índice oficial ≠ majoração (pode ser por decreto).</li>
+</ul>
+<aside class="enrichment-box"><h4>Enriquecimento · EC 132/2023</h4><p>CF, art. 156, § 1º, III: IPTU pode ter base atualizada pelo Executivo conforme critérios em <strong>lei municipal</strong>. Confrontar com Súmula 160/STJ (decreto não pode reajuste real acima da inflação na regra geral).</p></aside>
+
+<h3 id="art98-100">Arts. 98, 99 e 100</h3>
+<p><strong>Art. 98:</strong> tratados revogam ou modificam legislação interna (literalidade para prova; STF: especialidade). Podem conceder isenção de tributo estadual/municipal (República Federativa).</p>
+<p><strong>Art. 99:</strong> decretos limitados ao conteúdo e alcance das leis que regulamentam.</p>
+<p><strong>Art. 100:</strong> normas complementares — ADP-C: Atos normativos administrativos; Decisões com eficácia normativa (por lei); Práticas reiteradas; Convênios.</p>
+<div class="pega"><h4>Parágrafo único do art. 100 (P-J-A)</h4><p>Observância exclui <strong>penalidades</strong>, <strong>juros de mora</strong> e <strong>atualização monetária da base</strong> — <em>não</em> exclui o tributo principal devido.</p></div>
+
+<p><a class="btn" href="#simulado" data-quiz-jump="cap1">Resolver questões do capítulo 1 (Q1–Q6)</a></p>
       </section>
 
-      <section class="panel">
+      <section id="capitulo-2" class="study-section panel" aria-labelledby="capitulo-2-heading">
+        <h2>Vigência da legislação tributária</h2>
+<p class="lead">Quando e onde a norma passa a valer; vigência das normas complementares; art. 104 e anterioridade.</p>
+
+<h3 id="art101">Art. 101 — Regra geral</h3>
+<p>Remete às normas jurídicas em geral: LINDB (45 dias no país; 3 meses no exterior; sem repristinação automática) e LC 95/1998.</p>
+<aside class="enrichment-box"><h4>Enriquecimento</h4><p><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener">LINDB compilada</a> · <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm" target="_blank" rel="noopener">LC 95/1998</a>.</p></aside>
+
+<h3 id="art102-103">Arts. 102 e 103</h3>
+<p><strong>Art. 102:</strong> extraterritorialidade — Estados/DF/Municípios fora do território só por convênio ou lei de normas gerais da União.</p>
+<table class="compare-table"><thead><tr><th>Norma complementar</th><th>Vigência (art. 103)</th></tr></thead>
+<tbody>
+<tr><td>I — atos administrativos</td><td>Na publicação</td></tr>
+<tr><td>II — decisões com eficácia normativa</td><td>30 dias após publicação</td></tr>
+<tr><td>III — convênios</td><td>Data prevista no convênio</td></tr>
+</tbody></table>
+
+<h3 id="art104">Art. 104 — Anterioridade no CTN</h3>
+<p>Regra do 1º dia do exercício seguinte para instituição/majoração de impostos sobre patrimônio ou renda, novas hipóteses de incidência e extinção/redução de isenções (art. 178). Conectar com CF, art. 150, III, "b" e "c".</p>
+<div class="pega"><h4>FGV</h4><p>Alteração de <strong>prazo de recolhimento</strong> não é majoração (Súmula Vinculante 50/STF) e não exige lei no sentido do art. 97 para o vencimento.</p></div>
+<p><a class="btn" href="#simulado" data-quiz-jump="cap2">Questões Q7–Q12</a></p>
+      </section>
+
+      <section id="capitulo-3" class="study-section panel" aria-labelledby="capitulo-3-heading">
+        <h2>Aplicação da legislação tributária</h2>
+<p class="lead">Irretroatividade como regra · Art. 105 (futuros e pendentes) · Art. 106 (exceções).</p>
+
+<h3 id="art105">Art. 105 — Aplicação imediata</h3>
+<p>Legislação tributária aplica-se a fatos geradores <strong>futuros</strong> e <strong>pendentes</strong> (iniciados mas não concluídos — art. 116).</p>
+<aside class="enrichment-box"><h4>Enriquecimento · STF</h4><p>Súmula 584/STF superada (RE 183.130 / Tema 168): IR passa a seguir art. 105 + 116, não mais anualidade civil rígida.</p></aside>
+
+<h3 id="art106">Art. 106 — Retroatividade</h3>
+<ul>
+<li><strong>I</strong> — lei expressamente interpretativa: retroage em qualquer caso, sem penalidade sobre o passado interpretado.</li>
+<li><strong>II</strong> — retroatividade benéfica: ato <em>não definitivamente julgado</em>; alínea b exige ausência de fraude e de falta de pagamento de tributo.</li>
+</ul>
+<div class="pega"><h4>Pegadinha</h4><p>Art. 106, II, <strong>não</strong> retroage lei benéfica sobre alíquota de tributo em sentido amplo cobrado pela banca — foco em infrações/penalidades e hipóteses legais específicas. Leia o caso da apostila sobre multas punitiva x moratória.</p></div>
+<p><a class="btn" href="#simulado" data-quiz-jump="cap3">Questões Q13–Q18</a></p>
+      </section>
+
+      <section id="capitulo-4" class="study-section panel" aria-labelledby="capitulo-4-heading">
+        <h2>Interpretação da legislação tributária</h2>
+<p class="lead">Arts. 107 e 109 a 112 · Diferença interpretação x integração (art. 108).</p>
+
+<h3 id="art107">Art. 107 — LC 236/2026</h3>
+<div class="law-quote"><p>§§ 1º a 3º (LC 236/2026): solução de consulta e pareceres jurídicos; vinculação restrita ao órgão emissor (§ 2º); efeitos da consulta exclusivamente ao consulente (§ 3º).</p></div>
+<aside class="enrichment-box"><h4>Enriquecimento</h4><p><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm" target="_blank" rel="noopener">LC 236/2026</a> (altera CTN e art. 146). Alta probabilidade na prova FGV 2027.</p></aside>
+
+<h3 id="art109-110">Arts. 109 e 110 — Direito Privado</h3>
+<p><strong>109:</strong> direito privado define institutos, mas não efeitos tributários. <strong>110:</strong> lei tributária não altera conceito de direito privado usado pela CF/CE/LO para delimitar competência (ex.: SV 31 — ISS e locação de bem móvel).</p>
+
+<h3 id="art111-112">Arts. 111 e 112</h3>
+<p><strong>111 — literal:</strong> suspensão/exclusão do crédito; isenção; dispensa de obrigação acessória (macete O-S-E-I-D). <em>Não</em> inclui extinção do crédito nem imunidade.</p>
+<p><strong>112 — in dubio pro acusado:</strong> só infrações/penalidades e só havendo dúvida (CA-NA-AU-PE).</p>
+<p><a class="btn" href="#simulado" data-quiz-jump="cap4">Questões Q19–Q24</a></p>
+      </section>
+
+      <section id="capitulo-5" class="study-section panel" aria-labelledby="capitulo-5-heading">
+        <h2>Integração da legislação tributária</h2>
+<p class="lead">Lacunas normativas · Ordem sucessiva e taxativa · Art. 108 x art. 4º LINDB.</p>
+
+<h3 id="art108">Art. 108 — Ordem A-T-P-E</h3>
+<ol>
+<li><strong>Analogia</strong> (§ 1º: vedada para exigir tributo sem lei)</li>
+<li><strong>Princípios gerais de direito tributário</strong></li>
+<li><strong>Princípios gerais de direito público</strong></li>
+<li><strong>Equidade</strong> (§ 2º: não dispensa tributo devido)</li>
+</ol>
+<p>Sem costumes (diferente do art. 4º LINDB). Práticas reiteradas do art. 100, III são normas complementares, não integração pelo art. 108.</p>
+<div class="pega"><h4>FGV</h4><p>Autoridade não pode pular para equidade (IV) sem esgotar I, II e III — ordem <strong>sucessiva e vinculada</strong>.</p></div>
+<p><a class="btn" href="#simulado" data-quiz-jump="cap5">Questões Q25–Q30</a></p>
+      </section>
+
+      <section id="simulado" class="study-section panel" aria-labelledby="simulado-heading">
         <p class="section-kicker">Prática</p>
-        <h2>Simulados e revisão</h2>
-        <div class="chapter-grid">
-          <a class="chapter-card" href="simulado.html"><h3>Simulado FGV</h3><p>30 questões com correção (JavaScript)</p><span class="card-meta">simulado.html →</span></a>
-          <a class="chapter-card" href="flashcards.html"><h3>Flashcards</h3><p>Macetes L-T-D-N, P-J-A, A-T-P-E</p><span class="card-meta">flashcards.html →</span></a>
-          <a class="chapter-card" href="sintese.html"><h3>Quadro-síntese</h3><p>Revisão relâmpago</p><span class="card-meta">sintese.html →</span></a>
-        </div>
+  <h2 id="simulado-heading">30 questões no estilo FGV</h2>
+  <p class="lead">Gabarito da apostila · feedback ao clicar em Corrigir. Conteúdo das perguntas carregado de <code>data/quiz.json</code>.</p>
+  <div class="tabs" id="quiz-tabs" role="tablist"></div>
+  <div id="quiz-app"></div>
       </section>
 
+      <section id="flashcards" class="study-section panel" aria-labelledby="flashcards-heading">
+        <h2>Flashcards</h2>
+  <p class="muted">Clique para virar · conteúdo fixo nesta página.</p>
+  <div class="flashcard-deck" id="deck">
+    <div class="flashcard" tabindex="0" role="button"><div class="flashcard-inner"><div class="flashcard-face flashcard-front">Art. 96 — legislação tributária?</div><div class="flashcard-face flashcard-back">Leis, Tratados, Decretos, Normas complementares (L-T-D-N)</div></div></div>
+    <div class="flashcard" tabindex="0" role="button"><div class="flashcard-inner"><div class="flashcard-face flashcard-front">Art. 100, parágrafo único</div><div class="flashcard-face flashcard-back">Exclui P-J-A; tributo principal continua devido</div></div></div>
+    <div class="flashcard" tabindex="0" role="button"><div class="flashcard-inner"><div class="flashcard-face flashcard-front">Art. 108 — ordem</div><div class="flashcard-face flashcard-back">Analogia → Princ. tributários → Princ. direito público → Equidade</div></div></div>
+    <div class="flashcard" tabindex="0" role="button"><div class="flashcard-inner"><div class="flashcard-face flashcard-front">Art. 111 — literal</div><div class="flashcard-face flashcard-back">Suspensão, Exclusão, Isenção, Dispensa acessória (sem extinção/imunidade)</div></div></div>
+  </div>
+      </section>
+
+      <section id="exercicios" class="study-section panel" aria-labelledby="exercicios-heading">
+        <h2 id="exercicios-heading">Roteiro FGV integrado (art. 108)</h2>
+<ol>
+<li>Identifique se há <strong>norma expressa</strong> (interpretação) ou <strong>lacuna</strong> (integração).</li>
+<li>Distinja <strong>lei</strong> (art. 97) de <strong>legislação tributária</strong> (art. 96).</li>
+<li>Em benefício fiscal: teste <strong>art. 111</strong> (literal). Em multa: <strong>art. 112</strong> se houver dúvida.</li>
+<li>Em lacuna: percorra <strong>A-T-P-E</strong> sem pular degraus.</li>
+</ol>
+<p><a class="btn" href="#simulado">Ir ao simulado</a></p>
+      </section>
+
+      <section id="sintese" class="study-section panel" aria-labelledby="sintese-heading">
+        <h2 id="sintese-heading">Quadro-síntese arts. 96–112</h2>
+<table class="compare-table"><thead><tr><th>Art.</th><th>Tema</th><th>Regra de ouro FGV</th></tr></thead><tbody>
+<tr><td>96</td><td>Legislação tributária</td><td>L + tratados + decretos + normas complementares</td></tr>
+<tr><td>97</td><td>Legalidade</td><td>Só lei nos incisos; §1 majoração onerosa BC; §2 atualização monetária</td></tr>
+<tr><td>98</td><td>Tratados</td><td>Revogam/modificam interna; podem isentar tributo estadual/municipal</td></tr>
+<tr><td>99</td><td>Decretos</td><td>Alcance limitado à lei regulamentada</td></tr>
+<tr><td>100</td><td>Normas complementares</td><td>ADP-C; parágrafo único P-J-A</td></tr>
+<tr><td>101</td><td>Vigência</td><td>LINDB + LC 95</td></tr>
+<tr><td>102</td><td>Extraterritorialidade</td><td>Convênio ou normas gerais União</td></tr>
+<tr><td>103</td><td>Vigência complementares</td><td>Publicação / +30 dias / data convênio</td></tr>
+<tr><td>104</td><td>Anterioridade CTN</td><td>Exercício seguinte + art. 178</td></tr>
+<tr><td>105</td><td>Aplicação</td><td>Futuros e pendentes</td></tr>
+<tr><td>106</td><td>Retroatividade</td><td>I interpretativa; II benéfica + não definitivo</td></tr>
+<tr><td>107</td><td>Interpretação / consultas</td><td>LC 236 §§1-3 vinculação</td></tr>
+<tr><td>108</td><td>Integração</td><td>A-T-P-E sucessivo; sem costumes</td></tr>
+<tr><td>109-110</td><td>Direito privado</td><td>Institutos sim, efeitos não; 110 protege competência</td></tr>
+<tr><td>111</td><td>Literal</td><td>O-S-E-I-D (sem extinção/imunidade)</td></tr>
+<tr><td>112</td><td>Acusado</td><td>Só sanções com dúvida</td></tr>
+</tbody></table>
+<h3>Gabarito rápido Q1–30</h3>
+<p>Cap.1: C E A D B C · Cap.2: B D A E C B · Cap.3: D A E B C A · Cap.4: E D B C A E · Cap.5: D A E C B D</p>
+      </section>
+
+      <section id="glossario" class="study-section panel" aria-labelledby="glossario-heading">
+        <h2 id="glossario-heading">Glossário</h2>
+<dl class="glossary">
+<dt>Legislação tributária</dt><dd>Gênero normativo amplo (art. 96 CTN).</dd>
+<dt>Norma complementar</dt><dd>Ato infralegal do art. 100 — não confundir com Lei Complementar.</dd>
+<dt>Fato gerador pendente</dt><dd>Iniciado sob lei antiga, não concluído — art. 105 c/c 116.</dd>
+<dt>Integração</dt><dd>Preenchimento de lacuna (art. 108), distinto de interpretação.</dd>
+<dt>Solução de consulta</dt><dd>Interpretação administrativa — LC 236/2026, art. 107.</dd>
+</dl>
+      </section>
+
+      <section id="fontes" class="study-section panel" aria-labelledby="fontes-heading">
+        <h2 id="fontes-heading">Fontes oficiais e pesquisa web</h2>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">CTN compilado (Planalto)</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm" target="_blank" rel="noopener">LC 236/2026 — altera art. 107 CTN</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm" target="_blank" rel="noopener">Constituição Federal compilada</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm" target="_blank" rel="noopener">LINDB compilada</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm" target="_blank" rel="noopener">LC 95/1998</a></li>
+</ul>
+<p class="muted">Complementos: jurisprudência STF (SV 50, Tema 168, SV 31) e STJ (Súmula 160) conforme apostila.</p>
+      </section>
     </main>
   </div>
 
@@ -108,20 +270,20 @@
       <div class="footer-brand">
         <span class="brand-badge brand-badge--sm" aria-hidden="true">§</span>
         <p><strong>Legislação Tributária</strong> · CTN arts. 96 a 112</p>
-        <p class="footer-muted">Páginas HTML estáticas · GitHub Pages · banca FGV</p>
+        <p class="footer-muted">Estudo contínuo em página única · GitHub Pages</p>
       </div>
       <div>
-        <p class="footer-heading">Estudar</p>
+        <p class="footer-heading">Ir para</p>
         <ul class="footer-links">
-          <li><a href="capitulo-1.html">Capítulo 1</a></li>
-          <li><a href="simulado.html">Simulado</a></li>
-          <li><a href="sintese.html">Quadro-síntese</a></li>
+          <li><a href="#capitulo-1">Capítulo 1</a></li>
+          <li><a href="#simulado">Simulado</a></li>
+          <li><a href="#sintese">Quadro-síntese</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-heading">Referência</p>
         <ul class="footer-links">
-          <li><a href="fontes.html">Fontes oficiais</a></li>
+          <li><a href="#fontes">Fontes oficiais</a></li>
           <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">CTN Planalto</a></li>
           <li><a href="https://github.com/marcofreitas32/legislacao-tributaria-ctn-96-112" target="_blank" rel="noopener">Repositório</a></li>
         </ul>
@@ -129,7 +291,12 @@
     </div>
     <p class="footer-bottom">© 2026 · Material educacional · Não substitui orientação jurídica.</p>
   </footer>
-
   <script type="module" src="js/site-ui.js"></script>
+  <script type="module">
+import { initQuizPage } from './js/quiz-page.js';
+import { initFlashcards } from './js/flashcards.js';
+initQuizPage();
+initFlashcards();
+  </script>
 </body>
 </html>

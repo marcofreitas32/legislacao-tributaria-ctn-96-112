@@ -943,3 +943,15 @@ body.premium-site {
   background: var(--gold-dim);
   color: var(--gold-soft);
 }
+
+.study-section {
+  scroll-margin-top: calc(var(--header-h) + 1.25rem);
+}
+
+.single-page .main {
+  max-width: 52rem;
+}
+
+.single-page .breadcrumb {
+  display: none;
+}

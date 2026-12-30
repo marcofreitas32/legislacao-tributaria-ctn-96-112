@@ -36,14 +36,18 @@ export async function initQuizPage() {
     const qs = data.questions.filter((q) => q.chapter === cap);
     const title = chapters.find((x) => x.id === cap)?.title || "";
     renderQuiz(root, qs, title);
-    history.replaceState(null, "", `#${cap}`);
+    history.replaceState(null, "", `#simulado`);
   });
 
-  if (window.location.hash) {
-    const cap = window.location.hash.slice(1);
-    const btn = tabs.querySelector(`[data-cap="${cap}"]`);
-    btn?.click();
+  const hash = window.location.hash.slice(1);
+  if (hash && hash.startsWith("cap")) {
+    tabs.querySelector(`[data-cap="${hash}"]`)?.click();
   }
 }
 
-initQuizPage();
+document.addEventListener("click", (e) => {
+  const jump = e.target.closest("[data-quiz-jump]");
+  if (!jump) return;
+  const cap = jump.getAttribute("data-quiz-jump");
+  document.querySelector(`[data-cap="${cap}"]`)?.click();
+});
