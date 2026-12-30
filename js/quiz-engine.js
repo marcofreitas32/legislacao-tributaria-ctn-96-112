@@ -55,7 +55,12 @@ export function renderQuiz(root, questions, subtitle) {
         <button type="submit" class="btn">Corrigir</button>
         <button type="button" class="btn btn-ghost" data-reset>Refazer</button>
       </div>
-      <p class="quiz-score" data-score hidden></p>
+      <div class="quiz-verdict" data-verdict hidden aria-live="polite" aria-atomic="true">
+        <p class="quiz-score-line" data-score></p>
+        <p class="quiz-pct" data-pct></p>
+        <p class="quiz-result" data-result></p>
+        <p class="quiz-criterion muted">Critério FGV: aprovação com 70% ou mais de acertos.</p>
+      </div>
     </form>
   `;
 
@@ -84,9 +89,19 @@ export function renderQuiz(root, questions, subtitle) {
         fb.className = "quiz-feedback is-visible err";
       }
     });
-    const score = form.querySelector("[data-score]");
-    score.hidden = false;
-    score.textContent = `Acertos: ${ok} de ${displayQuestions.length}`;
+    const total = displayQuestions.length;
+    const pct = total ? Math.round((ok / total) * 100) : 0;
+    const passed = pct >= 70;
+    const verdict = form.querySelector("[data-verdict]");
+    verdict.hidden = false;
+    verdict.classList.toggle("is-pass", passed);
+    verdict.classList.toggle("is-fail", !passed);
+    form.querySelector("[data-score]").textContent = `Pontuação: ${ok} de ${total} acertos`;
+    form.querySelector("[data-pct]").textContent = `Desempenho: ${pct}%`;
+    form.querySelector("[data-result]").textContent = passed
+      ? "Resultado: APROVADO"
+      : "Resultado: REPROVADO";
+    verdict.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
 
   form.querySelector("[data-reset]").addEventListener("click", () => {
