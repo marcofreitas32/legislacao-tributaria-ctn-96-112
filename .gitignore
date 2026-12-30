@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.agent-tools/
+__pycache__/
+scripts/__pycache__/

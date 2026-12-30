@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curso interativo CTN arts. 96 a 112 — Legislação Tributária para FGV / Receita Federal">
+  <title>Início | CTN arts. 96–112</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir ao conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" data-home-link href="index.html">
+        <span class="brand-badge" aria-hidden="true">§</span>
+        <div>
+          <p class="brand-kicker">Apostila interativa · Receita Federal 2027</p>
+          <h1 class="brand-title">Legislação Tributária (CTN 96–112)</h1>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false" aria-label="Alternar tema">◐</button>
+        <button type="button" class="btn btn-ghost nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação do site">
+      <nav><ul class="site-nav" id="site-nav-list"></ul></nav>
+    </aside>
+    <main class="main" id="conteudo-principal" tabindex="-1">
+      <section class="panel hero">
+        <h2>Curso interativo a partir da apostila FGV</h2>
+        <p class="lead">
+          Estudo completo dos <strong>arts. 96 a 112 do CTN</strong> — Título I do Livro II (Legislação Tributária):
+          fontes, vigência, aplicação, interpretação e integração. Conteúdo extra: LC nº 236/2026 (art. 107), EC 132/2023,
+          súmulas STF/STJ e links para o texto oficial no Planalto.
+        </p>
+        <div class="callout callout-info">
+          <h3>Como navegar</h3>
+          <p>Use o menu lateral para os <strong>cinco capítulos</strong>, simulados com 30 questões no estilo FGV,
+            flashcards, exercícios e quadro-síntese. Cada capítulo é uma subpágina própria.</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Capítulos</h2>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="capitulos/01-fontes.html">
+            <h3>1 · Fontes</h3>
+            <p>Arts. 96–100 · Lei x legislação tributária · Legalidade · Tratados · Normas complementares</p>
+          </a>
+          <a class="chapter-card" href="capitulos/02-vigencia.html">
+            <h3>2 · Vigência</h3>
+            <p>Arts. 101–104 · LINDB · Extraterritorialidade · Art. 103 · Anterioridade no CTN</p>
+          </a>
+          <a class="chapter-card" href="capitulos/03-aplicacao.html">
+            <h3>3 · Aplicação</h3>
+            <p>Arts. 105–106 · Fatos futuros e pendentes · Retroatividade · Súmula 584/STF superada</p>
+          </a>
+          <a class="chapter-card" href="capitulos/04-interpretacao.html">
+            <h3>4 · Interpretação</h3>
+            <p>Arts. 107, 109–112 · LC 236/2026 · Direito Privado · Literal · In dubio pro acusado</p>
+          </a>
+          <a class="chapter-card" href="capitulos/05-integracao.html">
+            <h3>5 · Integração</h3>
+            <p>Art. 108 · Ordem A-T-P-E · Art. 108 x art. 4º LINDB · Equidade</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Prática e revisão</h2>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="questoes/index.html">
+            <h3>Simulado FGV</h3>
+            <p>30 questões inéditas da apostila · gabarito comentado interativo</p>
+          </a>
+          <a class="chapter-card" href="recursos/flashcards.html">
+            <h3>Flashcards</h3>
+            <p>Macetes L-T-D-N, P-J-A, O-S-E-I-D, A-T-P-E</p>
+          </a>
+          <a class="chapter-card" href="recursos/sintese.html">
+            <h3>Quadro-síntese</h3>
+            <p>Tabela arts. 96–112 · regra de ouro para prova</p>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <p>Fonte principal: apostila <em>CTN arts. 96 a 112</em> (FGV · Analista-Tributário) · Enriquecimento: Planalto, LC 236/2026, jurisprudência STF/STJ</p>
+  </footer>
+  <script type="module">
+    import { mountLayout } from "./js/layout.js";
+    mountLayout({ depth: 0, pageTitle: "Início", breadcrumb: [{ href: "index.html", label: "Início" }] });
+  </script>
+</body>
+</html>

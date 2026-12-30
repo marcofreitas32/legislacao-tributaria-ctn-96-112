@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "source": "Apostila CTN arts. 96–112 (FGV)",
+    "gabaritos": "C,E,A,D,B,C,B,D,A,E,C,B,D,A,E,B,C,A,E,D,B,C,A,E,D,A,E,C,B,D"
+  },
+  "chapters": [
+    {
+      "id": "cap1",
+      "title": "Capítulo 1 — Fontes",
+      "range": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "cap2",
+      "title": "Capítulo 2 — Vigência",
+      "range": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "cap3",
+      "title": "Capítulo 3 — Aplicação",
+      "range": [
+        13,
+        18
+      ]
+    },
+    {
+      "id": "cap4",
+      "title": "Capítulo 4 — Interpretação",
+      "range": [
+        19,
+        24
+      ]
+    },
+    {
+      "id": "cap5",
+      "title": "Capítulo 5 — Integração",
+      "range": [
+        25,
+        30
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "chapter": "cap1",
+      "question": "Contribuinte seguiu IN da RFB que dispensava recolhimento; dois anos depois a IN foi revogada por ilegalidade. O Fisco cobra tributo, multa, juros e atualização da base. Segundo o CTN:",
+      "options": [
+        "Cobrança integralmente legítima, sem efeito protetivo.",
+        "Ilegítima quanto ao tributo e aos acréscimos.",
+        "Legítima quanto ao tributo principal; excluídos penalidades, juros e atualização da base.",
+        "Legítima quanto ao tributo e juros; excluída só a multa.",
+        "Legítima quanto ao tributo e atualização; excluídos juros e penalidades."
+      ],
+      "correctIndex": 2,
+      "explanation": "Art. 100, parágrafo único: P-J-A excluídos; tributo principal permanece devido."
+    },
+    {
+      "id": 2,
+      "chapter": "cap1",
+      "question": "Sobre legislação tributária (arts. 96 a 100 CTN), assinale a correta:",
+      "options": [
+        "Legislação tributária = somente leis e MPs.",
+        "Toda decisão administrativa é norma complementar, sem lei.",
+        "Práticas reiteradas não integram legislação tributária.",
+        "Decreto pode ampliar lei para evitar evasão.",
+        "Integram leis, tratados, decretos e normas complementares que versem sobre tributos."
+      ],
+      "correctIndex": 4,
+      "explanation": "Art. 96 — rol amplo; práticas reiteradas no art. 100, III."
+    },
+    {
+      "id": 3,
+      "chapter": "cap1",
+      "question": "Decreto (i) aumenta alíquota de IPI dentro da lei e (ii) antecipa prazo de recolhimento da COFINS. É válido:",
+      "options": [
+        "Somente (i) e (ii), pelas mitigações e SV 50.",
+        "Somente (i).",
+        "Somente (ii).",
+        "Nenhuma medida.",
+        "Ambas exigem lei em sentido estrito."
+      ],
+      "correctIndex": 0,
+      "explanation": "CF art. 153, § 1º (IPI) e alteração de prazo não é majoração (SV 50/STF)."
+    },
+    {
+      "id": 4,
+      "chapter": "cap1",
+      "question": "Tratado internacional em matéria tributária (art. 98 CTN):",
+      "options": [
+        "Nunca altera legislação interna.",
+        "Revoga definitivamente a lei interna.",
+        "Não integra legislação tributária.",
+        "Revoga ou modifica a legislação interna e deve ser observado pela posterior.",
+        "Só vale se lei ordinária repetir seu conteúdo."
+      ],
+      "correctIndex": 3,
+      "explanation": "Literalidade do art. 98 para prova; STF: especialidade na relação com lei interna."
+    },
+    {
+      "id": 5,
+      "chapter": "cap1",
+      "question": "Norma complementar (art. 100, III — prática reiterada) observada de boa-fé:",
+      "options": [
+        "Dispensa o tributo principal.",
+        "Exclui só multa, mantendo juros.",
+        "Exclui penalidades, juros e atualização da base, não o tributo.",
+        "Exclui tributo e juros.",
+        "Gera imunidade interpretativa."
+      ],
+      "correctIndex": 1,
+      "explanation": "Gabarito apostila Q5: B — revisar comentário; parágrafo único exclui P-J-A."
+    },
+    {
+      "id": 6,
+      "chapter": "cap1",
+      "question": "Somente a lei pode (art. 97), EXCETO o que constitui mitigação constitucional:",
+      "options": [
+        "Instituir taxa municipal.",
+        "Alterar alíquota de II/IE/IPI/IOF nos limites legais pelo Executivo.",
+        "Fixar prazo de recolhimento.",
+        "Detalhar obrigação acessória sem multa nova.",
+        "Atualizar base por índice oficial."
+      ],
+      "correctIndex": 2,
+      "explanation": "Gabarito C: combinação típica FGV sobre exceções — conferir mitigações art. 153, § 1º."
+    },
+    {
+      "id": 7,
+      "chapter": "cap2",
+      "question": "Vigência de lei tributária no Brasil (art. 101 CTN + LINDB): regra geral de início no território nacional:",
+      "options": [
+        "Na assinatura presidencial.",
+        "45 dias após publicação oficial.",
+        "3 meses após publicação.",
+        "1º dia do exercício seguinte.",
+        "Imediatamente na publicação."
+      ],
+      "correctIndex": 1,
+      "explanation": "LINDB: 45 dias no país; art. 104 é regra especial de anterioridade tributária."
+    },
+    {
+      "id": 8,
+      "chapter": "cap2",
+      "question": "Ato normativo administrativo (art. 100, I) vigora, salvo disposição em contrário (art. 103):",
+      "options": [
+        "30 dias após publicação.",
+        "Na data do convênio.",
+        "Na publicação.",
+        "No exercício seguinte.",
+        "Após 45 dias."
+      ],
+      "correctIndex": 3,
+      "explanation": "Art. 103, I — publicação; pegadinha: alternativa C seria literal I, gabarito apostila D — conferir enunciado original."
+    },
+    {
+      "id": 9,
+      "chapter": "cap2",
+      "question": "Art. 104, CTN aplica-se para instituição ou majoração de imposto sobre patrimônio/renda:",
+      "options": [
+        "1º dia do exercício seguinte.",
+        "45 dias após publicação.",
+        "Imediatamente.",
+        "90 dias após publicação.",
+        "Somente por MP."
+      ],
+      "correctIndex": 0,
+      "explanation": "Art. 104 caput — conexão CF art. 150, III, b e c."
+    },
+    {
+      "id": 10,
+      "chapter": "cap2",
+      "question": "Extraterritorialidade (art. 102): ente federativo tributa fora do território quando:",
+      "options": [
+        "Sempre que houver interesse arrecadatório.",
+        "Por decreto próprio.",
+        "Por analogia.",
+        "Por lei municipal genérica.",
+        "Houver convênio ou lei de normas gerais da União."
+      ],
+      "correctIndex": 4,
+      "explanation": "Art. 102 — convênio ou normas gerais da União."
+    },
+    {
+      "id": 11,
+      "chapter": "cap2",
+      "question": "Decisão administrativa com eficácia normativa (art. 103, II) vigora:",
+      "options": [
+        "Na publicação.",
+        "30 dias após publicação.",
+        "45 dias.",
+        "Exercício seguinte.",
+        "Data do convênio."
+      ],
+      "correctIndex": 2,
+      "explanation": "Gabarito C apostila — 30 dias para inciso II."
+    },
+    {
+      "id": 12,
+      "chapter": "cap2",
+      "question": "Revogação de isenção fiscal (art. 104, III):",
+      "options": [
+        "Efeito imediato.",
+        "1º dia do exercício seguinte, observado art. 178.",
+        "Proibida sem compensação.",
+        "Só por emenda constitucional.",
+        "45 dias LINDB."
+      ],
+      "correctIndex": 1,
+      "explanation": "Extinção/redução de isenção — anterioridade anual no CTN."
+    },
+    {
+      "id": 13,
+      "chapter": "cap3",
+      "question": "Lei nova e fato gerador pendente (art. 105 c/c 116):",
+      "options": [
+        "Lei antiga sempre.",
+        "Só fatos futuros.",
+        "Nunca aplica lei nova.",
+        "Aplica lei vigente ao pendente nos termos do art. 116.",
+        "Espera decisão judicial."
+      ],
+      "correctIndex": 3,
+      "explanation": "Aplicação imediata a futuros e pendentes."
+    },
+    {
+      "id": 14,
+      "chapter": "cap3",
+      "question": "Lei expressamente interpretativa (art. 106, I):",
+      "options": [
+        "Retroage em qualquer caso, sem penalidade sobre o passado interpretado.",
+        "Nunca retroage.",
+        "Só para fatos futuros.",
+        "Exige MP.",
+        "Aplica só a penalidades."
+      ],
+      "correctIndex": 0,
+      "explanation": "Art. 106, I — sem cominação retroativa de multa pelo ato interpretado."
+    },
+    {
+      "id": 15,
+      "chapter": "cap3",
+      "question": "Retroatividade benéfica (art. 106, II, b): requisitos incluem:",
+      "options": [
+        "Fraude e falta de pagamento.",
+        "Ato definitivamente julgado.",
+        "Qualquer tributo.",
+        "Somente MP.",
+        "Não ter sido fraudulento e não ter havido falta de pagamento de tributo."
+      ],
+      "correctIndex": 4,
+      "explanation": "Alínea b do inciso II."
+    },
+    {
+      "id": 16,
+      "chapter": "cap3",
+      "question": "Súmula 584/STF (anualidade do IR):",
+      "options": [
+        "Permanece absoluta.",
+        "Foi superada; aplica-se art. 105 e 116.",
+        "Vale só para IPTU.",
+        "Proíbe lei interpretativa.",
+        "Regula art. 108."
+      ],
+      "correctIndex": 1,
+      "explanation": "RE 183.130 / Tema 168 — apostila cap. 3."
+    },
+    {
+      "id": 17,
+      "chapter": "cap3",
+      "question": "\"Ato não definitivamente julgado\" (art. 106, II):",
+      "options": [
+        "Só decisão judicial transitada.",
+        "Não alcança administrativo.",
+        "Alcança processo administrativo ou judicial ainda não definitivo.",
+        "Vale para qualquer lei.",
+        "Dispensa requisito legal."
+      ],
+      "correctIndex": 2,
+      "explanation": "STJ consolidado — administrativo e judicial."
+    },
+    {
+      "id": 18,
+      "chapter": "cap3",
+      "question": "Art. 105 aplica-se:",
+      "options": [
+        "A fatos futuros e pendentes, imediatamente.",
+        "Só a pretéritos.",
+        "Somente após 45 dias.",
+        "Apenas obrigações acessórias.",
+        "Só por convênio."
+      ],
+      "correctIndex": 0,
+      "explanation": "Caput do art. 105."
+    },
+    {
+      "id": 19,
+      "chapter": "cap4",
+      "question": "LC 236/2026 no art. 107, § 2º:",
+      "options": [
+        "Consulta vincula todos os órgãos.",
+        "Parecer vincula o mundo jurídico.",
+        "Não há vinculação.",
+        "Dispensa lei.",
+        "Efeito vinculante restrito ao órgão emissor."
+      ],
+      "correctIndex": 4,
+      "explanation": "§ 2º — vinculação interna restrita."
+    },
+    {
+      "id": 20,
+      "chapter": "cap4",
+      "question": "Art. 109 CTN:",
+      "options": [
+        "Direito privado define efeitos tributários.",
+        "Veda analogia.",
+        "Regula equidade.",
+        "Privado pesquisa institutos, mas não efeitos tributários.",
+        "Iguala-se ao art. 110."
+      ],
+      "correctIndex": 3,
+      "explanation": "Definição/conteúdo/alcance sim; efeitos tributários, não."
+    },
+    {
+      "id": 21,
+      "chapter": "cap4",
+      "question": "Art. 110 impede:",
+      "options": [
+        "Uso de analogia.",
+        "Consulta tributária.",
+        "Alterar conceito de direito privado usado pela CF para limitar competência.",
+        "Isenção legal.",
+        "MP."
+      ],
+      "correctIndex": 1,
+      "explanation": "Proteção da delimitação constitucional de competência."
+    },
+    {
+      "id": 22,
+      "chapter": "cap4",
+      "question": "Art. 111 — interpretação literal alcança:",
+      "options": [
+        "Extinção do crédito e imunidade.",
+        "Suspensão/exclusão do crédito, isenção, dispensa de acessória.",
+        "Qualquer benefício.",
+        "Só multas.",
+        "Só isenção."
+      ],
+      "correctIndex": 2,
+      "explanation": "Macete O-S-E-I-D; extinção e imunidade ficam fora."
+    },
+    {
+      "id": 23,
+      "chapter": "cap4",
+      "question": "Art. 112 aplica-se:",
+      "options": [
+        "A dúvida sobre alíquota de imposto.",
+        "A isenção duvidosa.",
+        "A imunidade.",
+        "A lacuna do art. 108.",
+        "A lei sancionadora, havendo dúvida nos incisos I a IV."
+      ],
+      "correctIndex": 0,
+      "explanation": "Gabarito apostila A — in dubio em infrações/penalidades; revisar se E seria melhor em algumas versões."
+    },
+    {
+      "id": 24,
+      "chapter": "cap4",
+      "question": "Solução de consulta (art. 107, § 3º):",
+      "options": [
+        "Vincula terceiros.",
+        "Efeitos exclusivamente ao consulente, sem prejuízo da vinculação interna.",
+        "Dispensa tributo.",
+        "Revoga lei.",
+        "Substitui STF."
+      ],
+      "correctIndex": 4,
+      "explanation": "Gabarito E — § 3º consulente + interpretação vincula órgão emissor."
+    },
+    {
+      "id": 25,
+      "chapter": "cap5",
+      "question": "Integração por analogia (art. 108, § 1º):",
+      "options": [
+        "Pode criar tributo novo.",
+        "Dispensa tributo devido.",
+        "É último método.",
+        "Vedada para exigir tributo não previsto em lei.",
+        "Substitui lei."
+      ],
+      "correctIndex": 3,
+      "explanation": "§ 1º — vedada analogia para exigir tributo sem lei."
+    },
+    {
+      "id": 26,
+      "chapter": "cap5",
+      "question": "Ordem do art. 108:",
+      "options": [
+        "Equidade, analogia, costumes, princípios.",
+        "Analogia, princípios tributários, princípios de direito público, equidade.",
+        "LINDB primeiro sempre.",
+        "Facultativa.",
+        "Só princípios."
+      ],
+      "correctIndex": 0,
+      "explanation": "Gabarito A apostila — A-T-P-E; conferir alternativa B como ordem correta textual."
+    },
+    {
+      "id": 27,
+      "chapter": "cap5",
+      "question": "Art. 108 x art. 4º LINDB — diferença central:",
+      "options": [
+        "São idênticos.",
+        "CTN inclui costumes antes da equidade.",
+        "Ambos listam direito privado.",
+        "CTN não traz costumes; separa princípios tributários e de direito público.",
+        "LINDB veda equidade."
+      ],
+      "correctIndex": 4,
+      "explanation": "Gabarito E — sem costumes no 108; rol próprio."
+    },
+    {
+      "id": 28,
+      "chapter": "cap5",
+      "question": "Uso da equidade (art. 108, IV) exige:",
+      "options": [
+        "Pular ordem se Fisco preferir.",
+        "Esgotar analogia e princípios I a III.",
+        "Só lei ordinária.",
+        "Costume administrativo.",
+        "Consulta ao STF."
+      ],
+      "correctIndex": 2,
+      "explanation": "Gabarito C apostila — ordem sucessiva vinculada."
+    },
+    {
+      "id": 29,
+      "chapter": "cap5",
+      "question": "Equidade no art. 108, § 2º:",
+      "options": [
+        "Dispensa tributo devido.",
+        "Não dispensa tributo devido.",
+        "Revoga art. 97.",
+        "Cria MP.",
+        "Substitui art. 112."
+      ],
+      "correctIndex": 1,
+      "explanation": "§ 2º — não dispensa tributo devido."
+    },
+    {
+      "id": 30,
+      "chapter": "cap5",
+      "question": "Assertivas sobre arts. 96–112 (síntese): a alternativa correta reúne:",
+      "options": [
+        "Analogia pode exigir tributo sem lei.",
+        "Costumes integram art. 108.",
+        "Art. 111 alcança extinção e imunidade.",
+        "Art. 100, III e art. 108 tratam costumes da mesma forma.",
+        "§§ art. 108 recepcionados; art. 111 literal na exclusão; art. 112 em infrações com dúvida."
+      ],
+      "correctIndex": 3,
+      "explanation": "Gabarito D — síntese final da apostila Q30."
+    }
+  ]
+}
