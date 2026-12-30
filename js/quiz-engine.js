@@ -9,47 +9,77 @@ function shuffleInPlace(arr) {
 /** Embaralha perguntas e alternativas; remapeia correctIndex. Não altera o JSON. */
 const SESSION_SETS_PREFIX = "quiz-session-sets-";
 
+function randomInt(max) {
+  if (max <= 0) return 0;
+  if (typeof crypto !== "undefined" && crypto.getRandomValues) {
+    const buf = new Uint32Array(1);
+    crypto.getRandomValues(buf);
+    return buf[0] % max;
+  }
+  return Math.floor(Math.random() * max);
+}
+
+function shuffleCopy(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = randomInt(i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 /** Sorteia N questões do banco do capítulo; não repete o mesmo conjunto (ids) na sessão. */
-export function sampleQuestionsForSession(pool, count, chapterId) {
+export function sampleQuestionsForSession(pool, count, chapterId, { avoidLast = false } = {}) {
   if (!pool.length) return [];
   const n = Math.min(count, pool.length);
-  if (pool.length <= n) {
-    return [...pool];
-  }
 
   const storageKey = `${SESSION_SETS_PREFIX}${chapterId}`;
+  const lastKey = `${SESSION_SETS_PREFIX}last-${chapterId}`;
   let usedSets = [];
+  let lastSig = "";
   try {
     usedSets = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
+    lastSig = sessionStorage.getItem(lastKey) || "";
   } catch {
     usedSets = [];
+  }
+
+  if (pool.length <= n) {
+    const all = shuffleCopy(pool);
+    return all;
   }
 
   let picked = null;
   let signature = "";
 
-  for (let attempt = 0; attempt < 100; attempt++) {
-    const shuffled = shuffleInPlace([...pool]);
+  for (let attempt = 0; attempt < 200; attempt++) {
+    const shuffled = shuffleCopy(pool);
     const slice = shuffled.slice(0, n);
     signature = slice
       .map((q) => q.id)
       .sort((a, b) => a - b)
       .join(",");
-    if (!usedSets.includes(signature)) {
+    const isRepeat = usedSets.includes(signature);
+    const isSameAsLast = avoidLast && lastSig && signature === lastSig;
+    if (!isRepeat && !isSameAsLast) {
       picked = slice;
       usedSets.push(signature);
       sessionStorage.setItem(storageKey, JSON.stringify(usedSets));
+      sessionStorage.setItem(lastKey, signature);
       break;
     }
   }
 
   if (!picked) {
-    picked = shuffleInPlace([...pool]).slice(0, n);
+    usedSets = [];
+    sessionStorage.setItem(storageKey, "[]");
+    picked = shuffleCopy(pool).slice(0, n);
     signature = picked
       .map((q) => q.id)
       .sort((a, b) => a - b)
       .join(",");
     sessionStorage.setItem(storageKey, JSON.stringify([signature]));
+    sessionStorage.setItem(lastKey, signature);
   }
 
   return picked;
@@ -68,7 +98,7 @@ export function shuffleQuizQuestions(questions) {
   });
 }
 
-export function renderQuiz(root, questions, subtitle, resampleRound) {
+export function renderQuiz(root, questions, subtitle, resampleRound, idHint = "") {
   if (!questions.length) {
     root.innerHTML = "<p class=\"muted\">Nenhuma questão neste filtro.</p>";
     return;
@@ -77,7 +107,7 @@ export function renderQuiz(root, questions, subtitle, resampleRound) {
   const displayQuestions = shuffleQuizQuestions(questions);
 
   root.innerHTML = `
-    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) nesta rodada · conjunto e alternativas embaralhados · critério 70%</p>
+    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) · IDs: ${escapeHtml(idHint || questions.map((q) => q.id).join(", "))} · ordem embaralhada · critério 70%</p>
     <form class="quiz-form" novalidate>
       ${displayQuestions
         .map(

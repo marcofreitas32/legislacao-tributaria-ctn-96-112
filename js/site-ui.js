@@ -77,16 +77,7 @@ function initSimuladoRefresh() {
 }
 
 function initQuizJumpLinks() {
-  document.querySelectorAll("[data-quiz-jump]").forEach((el) => {
-    el.addEventListener("click", () => {
-      const cap = el.getAttribute("data-quiz-jump");
-      if (cap) {
-        requestAnimationFrame(() => {
-          document.querySelector(`[data-cap="${cap}"]`)?.click();
-        });
-      }
-    });
-  });
+  /* data-quiz-jump tratado em quiz-page.js (evita clique duplo na aba). */
 }
 
 initTheme();
