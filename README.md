@@ -4,11 +4,19 @@ Site estático com capítulos, simulado de 30 questões, flashcards e referênci
 
 ## Publicação (GitHub Pages)
 
-O site é publicado na branch `main`, pasta raiz.
+Branch `main`, raiz do repositório. Cada rota é um **arquivo HTML físico** (ex.: `capitulo-1.html`, `simulado.html`).
+
+## Regenerar páginas
+
+```bash
+python scripts/build_pages.py
+```
+
+Extrai o corpo das fontes legadas em `capitulos/` (se existirem) ou edite o conteúdo em `build_pages.py` / arquivos gerados.
 
 ## Desenvolvimento local
 
-Abra `index.html` em um servidor estático local (ou use Live Server) para carregar `data/quiz.json` via fetch.
+Use um servidor estático local para o simulado (`data/quiz.json`). As páginas de capítulo funcionam sem JavaScript.
 
 ## Fonte
 

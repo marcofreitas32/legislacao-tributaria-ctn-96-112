@@ -4,7 +4,7 @@ const params = new URLSearchParams(window.location.search);
 const capFilter = params.get("cap");
 
 export async function initQuizPage() {
-  const res = await fetch(new URL("../data/quiz.json", import.meta.url));
+  const res = await fetch("data/quiz.json", { cache: "no-store" });
   const data = await res.json();
   let questions = data.questions;
   if (capFilter) {
