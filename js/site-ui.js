@@ -67,6 +67,15 @@ function initScrollSpy() {
   sections.forEach((sec) => observer.observe(sec));
 }
 
+function initSimuladoRefresh() {
+  const fire = () => window.dispatchEvent(new CustomEvent("quiz-refresh"));
+  document.querySelectorAll('a[href="#simulado"], .header-cta[href="#simulado"]').forEach((link) => {
+    link.addEventListener("click", () => {
+      setTimeout(fire, 80);
+    });
+  });
+}
+
 function initQuizJumpLinks() {
   document.querySelectorAll("[data-quiz-jump]").forEach((el) => {
     el.addEventListener("click", () => {
@@ -83,4 +92,5 @@ function initQuizJumpLinks() {
 initTheme();
 initMobileNav();
 initScrollSpy();
+initSimuladoRefresh();
 initQuizJumpLinks();

@@ -7,6 +7,54 @@ function shuffleInPlace(arr) {
 }
 
 /** Embaralha perguntas e alternativas; remapeia correctIndex. Não altera o JSON. */
+const SESSION_SETS_PREFIX = "quiz-session-sets-";
+
+/** Sorteia N questões do banco do capítulo; não repete o mesmo conjunto (ids) na sessão. */
+export function sampleQuestionsForSession(pool, count, chapterId) {
+  if (!pool.length) return [];
+  const n = Math.min(count, pool.length);
+  if (pool.length <= n) {
+    return [...pool];
+  }
+
+  const storageKey = `${SESSION_SETS_PREFIX}${chapterId}`;
+  let usedSets = [];
+  try {
+    usedSets = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
+  } catch {
+    usedSets = [];
+  }
+
+  let picked = null;
+  let signature = "";
+
+  for (let attempt = 0; attempt < 100; attempt++) {
+    const shuffled = shuffleInPlace([...pool]);
+    const slice = shuffled.slice(0, n);
+    signature = slice
+      .map((q) => q.id)
+      .sort((a, b) => a - b)
+      .join(",");
+    if (!usedSets.includes(signature)) {
+      picked = slice;
+      usedSets.push(signature);
+      sessionStorage.setItem(storageKey, JSON.stringify(usedSets));
+      break;
+    }
+  }
+
+  if (!picked) {
+    picked = shuffleInPlace([...pool]).slice(0, n);
+    signature = picked
+      .map((q) => q.id)
+      .sort((a, b) => a - b)
+      .join(",");
+    sessionStorage.setItem(storageKey, JSON.stringify([signature]));
+  }
+
+  return picked;
+}
+
 export function shuffleQuizQuestions(questions) {
   const shuffledQs = shuffleInPlace([...questions]);
   return shuffledQs.map((q) => {
@@ -20,7 +68,7 @@ export function shuffleQuizQuestions(questions) {
   });
 }
 
-export function renderQuiz(root, questions, subtitle) {
+export function renderQuiz(root, questions, subtitle, resampleRound) {
   if (!questions.length) {
     root.innerHTML = "<p class=\"muted\">Nenhuma questão neste filtro.</p>";
     return;
@@ -29,7 +77,7 @@ export function renderQuiz(root, questions, subtitle) {
   const displayQuestions = shuffleQuizQuestions(questions);
 
   root.innerHTML = `
-    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) · ordem embaralhada a cada carregamento · gabarito conforme apostila</p>
+    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) nesta rodada · conjunto e alternativas embaralhados · critério 70%</p>
     <form class="quiz-form" novalidate>
       ${displayQuestions
         .map(
@@ -105,7 +153,8 @@ export function renderQuiz(root, questions, subtitle) {
   });
 
   form.querySelector("[data-reset]").addEventListener("click", () => {
-    renderQuiz(root, questions, subtitle);
+    if (typeof resampleRound === "function") resampleRound();
+    else renderQuiz(root, questions, subtitle, resampleRound);
   });
 }
 

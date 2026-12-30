@@ -1,15 +1,30 @@
-import { renderQuiz } from "./quiz-engine.js";
+import { renderQuiz, sampleQuestionsForSession } from "./quiz-engine.js";
 
 const params = new URLSearchParams(window.location.search);
 const capFilter = params.get("cap");
 
+let quizRuntime = null;
+
+function getActiveCap(tabs) {
+  return tabs?.querySelector(".tab-btn.is-active")?.dataset.cap || "cap1";
+}
+
+function drawRound(cap) {
+  if (!quizRuntime) return;
+  const { data, chapters, root, tabs, perRound } = quizRuntime;
+  const pool = data.questions.filter((q) => q.chapter === cap);
+  const sampled = sampleQuestionsForSession(pool, perRound, cap);
+  const title = `${chapters.find((x) => x.id === cap)?.title || cap} · banco: ${pool.length} questões`;
+  renderQuiz(root, sampled, title, () => drawRound(cap));
+  tabs?.querySelectorAll(".tab-btn").forEach((b) => {
+    b.classList.toggle("is-active", b.dataset.cap === cap);
+  });
+}
+
 export async function initQuizPage() {
   const res = await fetch("data/quiz.json", { cache: "no-store" });
   const data = await res.json();
-  let questions = data.questions;
-  if (capFilter) {
-    questions = questions.filter((q) => q.chapter === capFilter);
-  }
+  const perRound = data.meta?.questionsPerRound ?? 6;
 
   const tabs = document.getElementById("quiz-tabs");
   const root = document.getElementById("quiz-app");
@@ -23,20 +38,20 @@ export async function initQuizPage() {
     )
     .join("");
 
-  const activeCap = capFilter || "cap1";
-  const activeQs = data.questions.filter((q) => q.chapter === activeCap);
-  renderQuiz(root, activeQs, `Capítulo — ${chapters.find((x) => x.id === activeCap)?.title || ""}`);
+  quizRuntime = { data, chapters, root, tabs, perRound };
+
+  const startCap = capFilter || "cap1";
+  drawRound(startCap);
 
   tabs.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-cap]");
     if (!btn) return;
-    tabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("is-active"));
-    btn.classList.add("is-active");
-    const cap = btn.dataset.cap;
-    const qs = data.questions.filter((q) => q.chapter === cap);
-    const title = chapters.find((x) => x.id === cap)?.title || "";
-    renderQuiz(root, qs, title);
+    drawRound(btn.dataset.cap);
     history.replaceState(null, "", `#simulado`);
+  });
+
+  window.addEventListener("quiz-refresh", () => {
+    drawRound(getActiveCap(tabs));
   });
 
   const hash = window.location.hash.slice(1);
