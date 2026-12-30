@@ -1,13 +1,37 @@
+function shuffleInPlace(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/** Embaralha perguntas e alternativas; remapeia correctIndex. Não altera o JSON. */
+export function shuffleQuizQuestions(questions) {
+  const shuffledQs = shuffleInPlace([...questions]);
+  return shuffledQs.map((q) => {
+    const tagged = q.options.map((text, originalIndex) => ({ text, originalIndex }));
+    shuffleInPlace(tagged);
+    return {
+      ...q,
+      options: tagged.map((t) => t.text),
+      correctIndex: tagged.findIndex((t) => t.originalIndex === q.correctIndex),
+    };
+  });
+}
+
 export function renderQuiz(root, questions, subtitle) {
   if (!questions.length) {
     root.innerHTML = "<p class=\"muted\">Nenhuma questão neste filtro.</p>";
     return;
   }
 
+  const displayQuestions = shuffleQuizQuestions(questions);
+
   root.innerHTML = `
-    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) · Gabarito conforme apostila</p>
+    <p class="quiz-intro muted">${subtitle} · ${questions.length} questão(ões) · ordem embaralhada a cada carregamento · gabarito conforme apostila</p>
     <form class="quiz-form" novalidate>
-      ${questions
+      ${displayQuestions
         .map(
           (q, qi) => `
         <fieldset class="quiz-question" data-qid="${q.id}">
@@ -39,7 +63,7 @@ export function renderQuiz(root, questions, subtitle) {
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     let ok = 0;
-    questions.forEach((q) => {
+    displayQuestions.forEach((q) => {
       const field = form.querySelector(`[data-qid="${q.id}"]`);
       const selected = field.querySelector(`input[name="q${q.id}"]:checked`);
       const fb = field.querySelector(".quiz-feedback");
@@ -62,16 +86,11 @@ export function renderQuiz(root, questions, subtitle) {
     });
     const score = form.querySelector("[data-score]");
     score.hidden = false;
-    score.textContent = `Acertos: ${ok} de ${questions.length}`;
+    score.textContent = `Acertos: ${ok} de ${displayQuestions.length}`;
   });
 
   form.querySelector("[data-reset]").addEventListener("click", () => {
-    form.reset();
-    form.querySelectorAll(".quiz-feedback").forEach((f) => {
-      f.classList.remove("is-visible", "ok", "err");
-      f.textContent = "";
-    });
-    form.querySelector("[data-score]").hidden = true;
+    renderQuiz(root, questions, subtitle);
   });
 }
 
